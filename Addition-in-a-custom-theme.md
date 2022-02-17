@@ -44,15 +44,15 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### List with all DLC
 ```
-<ContentControl x:Name="CheckDlc_PluginListDlcAll" />
+<ContentControl x:Name="CheckDlc_PluginListDlcAll" Height="300" />
 ```
 
 ### List with only owned DLC
 ```
-<ContentControl x:Name="CheckDlc_PluginListDlcOwned" />
+<ContentControl x:Name="CheckDlc_PluginListDlcOwned" Height="300" />
 ```
 
 ### List with only not owned DLC
 ```
-<ContentControl x:Name="CheckDlc_PluginListDlcNotOwned" />
+<ContentControl x:Name="CheckDlc_PluginListDlcNotOwned" Height="300" />
 ```
