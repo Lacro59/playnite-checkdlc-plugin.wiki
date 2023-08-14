@@ -13,6 +13,12 @@ The _SourceName_ for the plugin is **CheckDlc**
 | EnableIntegrationListDlcOwned    | bool                   | true          | Settings to display or not list with only owned DLC.          | 
 | EnableIntegrationListDlcNotOwned | bool                   | true          | Settings to display or not list with only not owned DLC.      | 
 
+### Plugin data for game selected
+
+| CustomOption                   | Type                   | Default       | Description                                                 |
+| ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
+| HasData                        | bool                   | false         | Indicates if the game has data.                             | 
+
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
 ## Visibility 
