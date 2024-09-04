@@ -18,6 +18,7 @@ The _SourceName_ for the plugin is **CheckDlc**
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | HasData                        | bool                   | false         | Indicates if the game has data.                             | 
+| ListDlcs                       | List                   | List.Empty    | [details](https://github.com/Lacro59/playnite-checkdlc-plugin/blob/master/source/Models/Dlc.cs) |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
